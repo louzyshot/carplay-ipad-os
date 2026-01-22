@@ -1,0 +1,9 @@
+{
+  "name": "CarPlay iPadOS Replica",
+  "description": "A high-fidelity Apple CarPlay replica for iPadOS featuring a split-screen dashboard with Google Maps, interactive app widgets, and a Gemini-powered AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
